@@ -1,0 +1,10 @@
+Game Client	Unity
+Game Engine	Unity 3D
+Networking	FishNet
+Backend	ASP.NET Core Web API
+Programmiersprache	C#
+Datenbank	PostgreSQL
+ORM	Entity Framework Core
+Datenbankzugriff	Npgsql
+API-Kommunikation	REST / HTTP
+Realtime-Kommunikation	FishNet
