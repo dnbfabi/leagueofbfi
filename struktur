@@ -1,0 +1,30 @@
+BLACKOUT/
+│
+├── Client/
+│   ├── Assets/
+│   │   ├── Scripts/
+│   │   │   ├── Authentication/
+│   │   │   ├── Navigation/
+│   │   │   ├── Lobby/
+│   │   │   └── UI/
+│   │   ├── Scenes/
+│   │   ├── Prefabs/
+│   │   └── UI/
+│   │
+│   └── ProjectSettings/
+│
+├── GameServer/
+│   ├── Assets/
+│   └── ProjectSettings/
+│
+├── Backend/
+│   ├── Controllers/
+│   ├── Services/
+│   ├── Models/
+│   ├── Data/
+│   └── DTOs/
+│
+├── Database/
+│   └── Migrations/
+│
+└── Documentation/
